@@ -1,0 +1,21 @@
+Lullock — the bedtime puzzle that dims you to sleep
+=====================================================
+
+How to open it
+--------------
+Open index.html in desktop Chrome. No install, no network, no account.
+Just double-click the file, or serve the folder with any static server
+and visit it in Chrome.
+
+How a session goes
+-----------------
+Press "Begin" (sound starts only after you press it, as browsers require).
+Three rings turn slowly on their own. Drag a ring — or focus the board
+and use the arrow keys (1, 2, 3 choose a ring) — to rest each little moon
+at the top. A moon that reaches the top settles with a soft chime.
+As the moons come home the scene dims and the sound quiets. When all
+three moons rest at the top, the puzzle fades and a short breathing cue
+closes the session: four slow breaths, in for four seconds, out for six,
+then "Sleep well."
+
+There is no score, no timer, no fail state and no fast action.
